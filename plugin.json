@@ -1,0 +1,49 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "kdp-market-data",
+  "version": "1.1.0",
+  "description": "Verified Amazon KDP categories, 7 packed backend keywords, live comparable titles, and Amazon Ads targets across US, DE, ES, IT, and FR.",
+  "author": {
+    "name": "ManuscriptReport",
+    "email": "florin@manuscriptreport.com",
+    "url": "https://manuscriptreport.com"
+  },
+  "homepage": "https://manuscriptreport.com/mcp",
+  "repository": "https://github.com/ManuscriptReport/kdp-market-data-mcp",
+  "license": "MIT",
+  "keywords": [
+    "amazon-kdp",
+    "kdp-categories",
+    "kdp-keywords",
+    "book-marketing",
+    "self-publishing",
+    "comp-titles",
+    "amazon-ads",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "KDP Market Data",
+        "shortDescription": "Verified Amazon KDP research",
+        "longDescription": "Research verified Amazon KDP browse categories, 7 packed <=50-character backend keywords with Amazon search volumes, live Kindle comparable titles, and Amazon Ads ASIN and keyword targets from a book synopsis. Supports US (com), Germany (de), Spain (es), Italy (it), and France (fr). Every recommendation includes a why_chosen rationale, and synopses are never stored or used to train AI models.",
+        "developerName": "ManuscriptReport",
+        "category": "Productivity",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://manuscriptreport.com/mcp",
+        "privacyPolicyURL": "https://manuscriptreport.com/privacy",
+        "termsOfServiceURL": "https://manuscriptreport.com/terms",
+        "defaultPrompt": [
+          "Find my best 3 Amazon KDP categories and 7 backend keywords for this synopsis.",
+          "Run a full KDP launch pack on amazon.com for my book pitch.",
+          "Find German (de) KDP categories, keywords, and comp titles for my novel."
+        ],
+        "brandColor": "#107D75",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}
