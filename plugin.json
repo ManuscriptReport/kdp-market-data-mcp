@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "kdp-market-data",
   "version": "1.1.0",
-  "description": "Verified Amazon KDP categories, 7 packed backend keywords, live comparable titles, and Amazon Ads targets across US, DE, ES, IT, and FR.",
+  "description": "Picks the best KDP categories, 7 backend keywords, comparable titles and Amazon Ads targets for your book, with the reasoning and market figures behind each choice. US, DE, ES, IT, FR.",
   "author": {
     "name": "ManuscriptReport",
     "email": "florin@manuscriptreport.com",
@@ -25,8 +25,8 @@
     "com.openai": {
       "interface": {
         "displayName": "KDP Market Data",
-        "shortDescription": "Verified Amazon KDP research",
-        "longDescription": "Research verified Amazon KDP browse categories, 7 packed <=50-character backend keywords with Amazon search volumes, live Kindle comparable titles, and Amazon Ads ASIN and keyword targets from a book synopsis. Supports US (com), Germany (de), Spain (es), Italy (it), and France (fr). Every recommendation includes a why_chosen rationale, and synopses are never stored or used to train AI models.",
+        "shortDescription": "KDP launch planning for your book",
+        "longDescription": "Picks the Amazon KDP categories, 7 backend keywords (<=50 characters each, with search volumes), comparable titles, and Amazon Ads targets that fit your book best, from a short synopsis. An AI analysis of the book produces candidates, which are scored against Amazon market signals, keyword search volumes, and ManuscriptReport's own sales-estimate model. Supports US (com), Germany (de), Spain (es), Italy (it), and France (fr). Every pick includes a why_chosen rationale, and synopses are never stored or used to train AI models.",
         "developerName": "ManuscriptReport",
         "category": "Productivity",
         "capabilities": [

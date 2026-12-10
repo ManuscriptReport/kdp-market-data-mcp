@@ -11,7 +11,7 @@
     {
       "name": "kdp-market-data",
       "source": "./",
-      "description": "Amazon KDP categories, 7 backend keywords with real search volume, comparable titles and Amazon Ads targets for your book (US, DE, ES, IT, FR)."
+      "description": "Picks the best KDP categories, 7 backend keywords, comparable titles and Amazon Ads targets for your book, with the reasoning and market figures behind each choice. US, DE, ES, IT, FR."
     }
   ]
 }
