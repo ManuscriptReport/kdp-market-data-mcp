@@ -1,0 +1,23 @@
+{
+  "name": "kdp-market-data",
+  "version": "1.1.0",
+  "description": "Amazon KDP market data for your book: the lowest-competition categories it belongs in, 7 backend keywords with real search volume, comparable titles and Amazon Ads targets, across amazon.com, .de, .es, .it and .fr.",
+  "author": {
+    "name": "ManuscriptReport",
+    "email": "florin@manuscriptreport.com",
+    "url": "https://manuscriptreport.com"
+  },
+  "homepage": "https://manuscriptreport.com/mcp",
+  "repository": "https://github.com/ManuscriptReport/kdp-market-data-mcp",
+  "license": "MIT",
+  "keywords": [
+    "amazon-kdp",
+    "kdp-categories",
+    "kdp-keywords",
+    "book-marketing",
+    "self-publishing",
+    "comp-titles",
+    "amazon-ads",
+    "mcp"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "manuscriptreport",
+  "owner": {
+    "name": "ManuscriptReport",
+    "email": "florin@manuscriptreport.com"
+  },
+  "metadata": {
+    "description": "ManuscriptReport's Amazon KDP market data for authors and publishers."
+  },
+  "plugins": [
+    {
+      "name": "kdp-market-data",
+      "source": "./",
+      "description": "Amazon KDP categories, 7 backend keywords with real search volume, comparable titles and Amazon Ads targets for your book (US, DE, ES, IT, FR)."
+    }
+  ]
+}

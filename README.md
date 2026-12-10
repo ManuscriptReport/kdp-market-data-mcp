@@ -14,18 +14,30 @@ Learn more & inspect sample outputs at [manuscriptreport.com/mcp](https://manusc
 
 ## 60-Second Setup (No Terminal Required)
 
+The link to paste:
+
+```
+https://mcp.manuscriptreport.com/mcp
+```
+
 ### Claude.ai / Claude Desktop / Claude Mobile
-1. Open Claude → go to **Plugins** *(or **Customize → Connectors**; on Team/Enterprise, an Owner adds it under Organization settings → Connectors)*.
-2. Click **`+` (Add) → Add custom connector / MCP server**, name it **ManuscriptReport KDP Market Data**, paste `https://mcp.manuscriptreport.com/mcp`, and click **Add / Sign in**.
-3. Enter your email, type the **6-digit verification code** from **ManuscriptReport** (`mcp@mail.manuscriptreport.com`), and click **Verify & Allow Access**.
-4. In any chat, click **`+` → Plugins / Connectors** to confirm it's toggled on. New accounts automatically start with **5 free live credits** (no credit card required).
+1. Open Claude → go to **Plugins** *(or **Customize → Connectors**)*.
+2. Click **`+` → Add custom connector / MCP server**, name it **ManuscriptReport**, paste the link above, and click **Add / Sign in**.
+3. Enter your email and the **6-digit code** we send you, then click **Verify & Allow Access**.
+4. Start a new chat and paste your synopsis. New accounts start with **5 free live credits** (no credit card required). *(If nothing happens, check **ManuscriptReport** is on under **`+` → Plugins / Connectors**.)*
 
-### ChatGPT
-1. Open `chatgpt.com` → go to **Plugins** *(or **Apps → `+`**; if custom MCP servers are hidden, enable **Developer Mode** under Settings → Security and sign-in)*.
-2. Click **Add custom MCP server**, name it **ManuscriptReport KDP Market Data**, paste `https://mcp.manuscriptreport.com/mcp`, and choose **OAuth**.
-3. Acknowledge the notice, sign in with your email + 6-digit verification code from **ManuscriptReport**, and approve access.
+### ChatGPT (web)
+1. Open `chatgpt.com` → go to **Plugins**.
+2. Click **`+` → Add custom MCP server**, name it **ManuscriptReport**, paste the link above, and choose **OAuth**.
+3. Tick **I understand and want to continue**, click **Create**, then sign in with your email and the **6-digit code** we send you.
 
-### Claude Code / Cursor
+### Claude Code plugin (connector + skill in one install)
+```text
+/plugin marketplace add ManuscriptReport/kdp-market-data-mcp
+/plugin install kdp-market-data@manuscriptreport
+```
+
+### Claude Code / Cursor (connector only)
 ```bash
 claude mcp add --transport http kdp-data https://mcp.manuscriptreport.com/mcp
 ```
@@ -72,3 +84,4 @@ Every tool accepts a `synopsis` (1–5 paragraphs) plus optional `marketplace` (
 - Privacy policy: [manuscriptreport.com/privacy](https://manuscriptreport.com/privacy)
 - Terms: [manuscriptreport.com/terms](https://manuscriptreport.com/terms)
 - Account & billing: [manuscriptreport.com/mcp/account](https://manuscriptreport.com/mcp/account)
+- Delete your account and data: write to us through the [contact page](https://manuscriptreport.com/contact) ([how deletion works](https://manuscriptreport.com/privacy#delete-your-data))
