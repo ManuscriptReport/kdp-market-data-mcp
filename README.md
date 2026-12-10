@@ -1,5 +1,7 @@
 # ManuscriptReport — KDP Market Data MCP Server
 
+[![ManuscriptReport KDP Market Data MCP connector](https://glama.ai/mcp/connectors/com.manuscriptreport.mcp/manuscript-report-kdp-market-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.manuscriptreport.mcp/manuscript-report-kdp-market-data)
+
 Let **Claude**, **ChatGPT**, **Cursor**, **Claude Code**, and **OpenClaw** pick the best KDP categories, 7 backend keywords, comparable titles, and Amazon Ads targets for your book, with the reasoning and market figures behind each choice, across **5 Amazon marketplaces (`com`, `de`, `es`, `it`, `fr`)**.
 
 How it decides: an AI analysis of your book (genre, tropes, audience) produces candidates; ManuscriptReport's selection rules score them against Amazon market signals, keyword search volumes, and our own sales-estimate model, and keep the best fit.
@@ -10,7 +12,7 @@ How it decides: an AI analysis of your book (genre, tropes, audience) produces c
 https://mcp.manuscriptreport.com/mcp
 ```
 
-Learn more & inspect sample outputs at [manuscriptreport.com/mcp](https://manuscriptreport.com/mcp).
+Learn more & inspect sample outputs at [manuscriptreport.com/mcp](https://manuscriptreport.com/mcp), or see the connector's listing [on Glama](https://glama.ai/mcp/connectors/com.manuscriptreport.mcp/manuscript-report-kdp-market-data).
 
 ---
 
